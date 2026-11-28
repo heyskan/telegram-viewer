@@ -1,111 +1,118 @@
 {
   "channel": "proxy_kafee",
-  "last_update": "2026-11-28 12:20:19",
+  "last_update": "2026-11-28 20:13:20",
   "posts": [
+    {
+      "id": 49164,
+      "time": "2026-11-28T20:08:04+00:00",
+      "text": "vless://3e8ff735-35cc-4da7-a777-26e667b49b71@client.mobileahmadreza.ir:8080?encryption=mlkem768x25519plus.native.0rtt.sR0vO1iAqU6Pu-xcDWuaHO3Y6CK7J9dQqB7AXfHlshk&security=none&type=tcp&headerType=http&host=tgju.org&path=%2Fapi%2Fv1%2Fstream#Channel%20%3A%20%40proxy_kafee\nvless://2729e79d-1638-403d-b55c-83c2182a7ea0@signup.spacecdn.ir:56066?encryption=mlkem768x25519plus.native.0rtt.QqINAHsy4TALEd8eYzSpnZNF0W8o5IA0C4kEO3sWySc&security=tls&sni=login.zanjanphone.ir&fp=chrome&type=ws&host=login.zanjanphone.ir&path=%2Fsignup#Channel%20%3A%20%40proxy_kafee\nvless://3e8ff735-35cc-4da7-a777-26e667b49b71@uk.1more.mobileahmadreza.ir:8080?encryption=mlkem768x25519plus.native.0rtt.nOlNAgPn7gdHlQRxw7l51pw1QTiT5st8GSm1M5uSWDk&security=none&type=tcp&headerType=http&host=tgju.org&path=%2F#Channel%20%3A%20%40proxy_kafee\nvless://db7fbd5d-77f2-4631-b262-1df91aac5b06@sub.unive30t.ir:25687?encryption=none&security=reality&sni=addons.mozilla.org&fp=chrome&pbk=iFIulneYndC3YoBr_e_DJFTlP8plwuCHyXnkdkM1QCw&sid=e75673ce&spx=%2F0e234e48f7aca5f&type=xhttp&path=%2F6ba2e97b68&mode=auto&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D#Channel%20%3A%20%40Daily_Configs\nvless://2729e79d-1638-403d-b55c-83c2182a7ea0@enter.toyotacamry2026.ir:42130?encryption=mlkem768x25519plus.native.0rtt.7uOyrccvTH3o41kiN6Rqh7gb3jyvBhcLGhaXL2e1K3o&security=tls&sni=login.zanjanphone.ir&fp=chrome&type=ws&host=login.zanjanphone.ir&path=%2F#Channel%20%3A%20%40proxy_kafee\nvless://3e8ff735-35cc-4da7-a777-26e667b49b71@trfiba.nilonshop.mobileahmadreza.ir:8080?encryption=mlkem768x25519plus.native.0rtt.2yYqMsaIGvSfY6WZ1iUyPfMaG4R-gquh9SlrTWvwySg&security=none&type=tcp&headerType=http&host=tgju.org&path=%2Fapi%2Fv1%2Fstream#Channel%20%3A%20%40proxy_kafee\nvless://3e8ff735-35cc-4da7-a777-26e667b49b71@us2.motrinshop.mobileahmadreza.ir:8080?encryption=mlkem768x25519plus.native.0rtt.pNtWyfGbKinfx2jebhX5Un89Pv625fhdePSPOrXU-UU&security=none&type=tcp&headerType=http&host=storage-p2.googleapis.com&path=%2Fapi%2Fv1%2Fstream#Channel%20%3A%20%40proxy_kafee\nvless://3e8ff735-35cc-4da7-a777-26e667b49b71@render.com:2053?encryption=none&security=tls&sni=n9.fireshoponline.ir&fp=chrome&alpn=h2%2Chttp%2F1.1&type=xhttp&host=n9.fireshoponline.ir&path=%2F&mode=auto&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Atrue%7D#Channel%20%3A%20%40proxy_kafee\nvless://3e8ff735-35cc-4da7-a777-26e667b49b71@static.23.104.98.91.clients.your-server.de:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=static.82.141.233.167.clients.your-server.de&fp=chrome&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#Channel%20%3A%20%40proxy_kafee\nvless://3e8ff735-35cc-4da7-a777-26e667b49b71@de4kio.mobileahmadreza.ir:2094?encryption=mlkem768x25519plus.native.0rtt.g99eWhwzQbzMnYqAee-1wis9cRFcyjY1PoiNct-BLTA&security=none&type=tcp&headerType=http&host=dynu.com&path=%2F#Channel%20%3A%20%40proxy_kafee\nvless://3e8ff735-35cc-4da7-a777-26e667b49b71@tekno.testhzmfti.mobileahmadreza.ir:2092?encryption=mlkem768x25519plus.native.0rtt.3Q1ZNHVMFKULrSkxiOyi8rtqOxFefJTYo0-d4KiRQHY&security=none&type=tcp&headerType=http&host=dynu.com&path=%2F#Channel%20%3A%20%40proxy_kafee\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTOUVpTFIwemRpeVJKWVR6@102.133.225.98:443?#Channel%20%3A%20%40proxy_kafee\nvless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=edge&type=ws&host=matrix.learnpodedu.com&path=%2F#Channel%20%3A%20%40proxy_kafee\nvless://b2882b8b-b0f3-44e5-8393-4ebb29a31034@sub.unive30t.ir:25687?encryption=none&security=reality&sni=addons.mozilla.org&fp=chrome&pbk=iFIulneYndC3YoBr_e_DJFTlP8plwuCHyXnkdkM1QCw&sid=4fa9b9c25466493f&spx=%2F5971b07a9bb50f7&type=xhttp&path=%2F6ba2e97b68&mode=auto&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%ز#Channel%20%3A%20%40proxy_kafee\n\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
+      "views": "490",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49163,
+      "time": "2026-11-28T18:44:06+00:00",
+      "text": "🔴🔴شبکه عبری «i24NEWS»: آیزنکوت در حال بررسی اعلام تشکیل دولت در ساعات ابتدایی امشب است.\n\n🔥 پروکسی 🔥 پروکسی 🔥 پروکسی 🔥 پروکسی 🔥 پروکسی 🔥 پروکسی 🔥\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
+      "views": "6.81K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49162,
+      "time": "2026-11-28T18:38:55+00:00",
+      "text": "162.159.233.127\n104.19.99.148\n104.25.248.209\n104.16.124.49\n104.19.183.244\n104.18.255.185\n104.20.9.212\n104.19.11.158\n104.25.178.31\n104.16.145.21\n104.16.20.223\n104.17.149.203\n104.19.199.72\n104.19.190.54\n104.24.52.205\n104.16.211.14\n104.17.21.123\n104.21.116.52\n104.17.230.114\n104.24.43.63\n104.27.47.139\n172.64.235.82\n104.16.251.214\n172.67.127.54\n104.19.62.194\n104.21.112.86\n🛑 دانلود برنامه شیرو خورشید \n\n@proxy_kafee",
+      "views": "7.08K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49161,
+      "time": "2026-11-28T18:12:00+00:00",
+      "text": "داخل فایل 306 عدد سرور از تمام کشورها هست ری اکشن فراموش نکنید\nمخابرات و تمام اپراتورها \n\nبااین برنامه اجرا کنید PattNG👉👉 کیلیک کنید \n#ویتوری #v2box\n #pattNG\n\n@proxy_kafee",
+      "views": "7.99K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49160,
+      "time": "2026-11-28T17:26:11+00:00",
+      "text": "مخصوص گیم اینستاگرام یوتیوب سرعتش فوق‌العاده است ☺️ری اکشن فراموش نکنید",
+      "views": "9.2K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49155,
+      "time": "2026-11-28T17:24:43+00:00",
+      "text": "دانلود برنامه از گوگل پلی\nدانلود اپلیکیشن wg\n\n(آموزش گذاشتن فایل در برنامه) اول ذخیره کنید بعد داخل برنامه اجرا کنید\n\nاگر وصل نشد رو اینجا کلیک کنید \n\n\n@proxy_kafee\n\n#وایگراد",
+      "views": "9.22K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49154,
+      "time": "2026-11-28T17:07:18+00:00",
+      "text": "🚨🇮🇱نتانیاهو : موافقت کردم که آیزنکوت اول نخست وزیر بشه و من جایگزین باشم.\n\n🔥 پروکسی 🔥 پروکسی 🔥\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
+      "views": "9.82K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49153,
+      "time": "0:09",
+      "text": "🔴🔴شلیک پدافند هوایی در جاسک گزارش میشه\n\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
+      "views": "9.68K",
+      "reactions": [],
+      "images": [],
+      "videos": [
+        "data/media/proxy_kafee_49153_714bd99d.mp4"
+      ]
+    },
+    {
+      "id": 49152,
+      "time": "0:30",
+      "text": "🔴بازی آخوندکشی رو هم ساختن انگار‌\n\n🔥 پروکسی 🔥\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
+      "views": "12.3K",
+      "reactions": [],
+      "images": [],
+      "videos": [
+        "data/media/proxy_kafee_49152_0e2d4831.mp4"
+      ]
+    },
+    {
+      "id": 49151,
+      "time": "2026-11-28T15:17:49+00:00",
+      "text": "🛑تمام مدارس، بانک‌ها و دانشگاه‌های استان قم دوشنبه تعطیل رسمی شد \n\nدلیل: برگزاری رزمایش بزرگ اقتدار جان‌فدایان \n\n🔥 پروکسی 🔥\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
+      "views": "12.6K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49150,
+      "time": "2026-11-28T12:50:10+00:00",
+      "text": "🛑گوزنامه فارس: برخی صرافی‌ها مثل نوبیتکس بدلیل هیجانات🤡 بازار، معامله تتر رو متوقف کردن.\n\n🔥 پروکسی 🔥 پروکسی 🔥\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
+      "views": "14.4K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
     {
       "id": 49140,
       "time": "2026-11-28T12:01:25+00:00",
       "text": "#openvpn\n#کانفیگ #config\n#فیلترشکن\nکانفیگ open vpn 😈\n\nدانلود فایل برنامه open vpn\n\nدانلود برای آیفون \n\nحتما آپدیت کنید از گوگل پلی ❤️‍🔥\n\nخطا retry داد ۴ الی ۵ بزنید روی retry وصل میشه 🌹",
-      "views": "1.06K",
+      "views": "14.8K",
       "reactions": [],
       "images": [],
       "videos": []
-    },
-    {
-      "id": 49139,
-      "time": "2026-11-28T11:33:12+00:00",
-      "text": "vless://ff1906a5-a446-44e4-8e72-4e2d61775fa0@ns2.irts.lol:443?encryption=none&security=tls&sni=ns2.irts.lol&fp=chrome&type=tcp&headerType=none#Channel%20%3A%20%40proxy_kafee\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.203:8080?#Channel%20%3A%20%40proxy_kafee\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080?#Channel%20%3A%20%40proxy_kafee\nvless://6abc3808-efe4-4a10-81dd-d1631d00cecb@signup.spacecdn.ir:56066?encryption=mlkem768x25519plus.native.0rtt.QqINAHsy4TALEd8eYzSpnZNF0W8o5IA0C4kEO3sWySc&security=tls&sni=login.zanjanphone.ir&fp=chrome&type=ws&host=login.zanjanphone.ir&path=%2Fsignup#Channel%20%3A%20%40proxy_kafee\nvless://8e626387-6fc8-4d3c-9877-dc1fbaf2bc68@ipfast.kingmna.com:443?encryption=none&security=tls&sni=cdn.akamai.steamstatic.com&fp=chrome&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&type=ws&host=finalnsdger.global.ssl.fastly.net.&path=%2F#Channel%20%3A%20%40proxy_kafee\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.223:8080?#Channel%20%3A%20%40proxy_kafee\nvless://364D2D52-E61E-4E52-80EC-2BC6BDF15349@fr-free.fastestrelay.com:443?encryption=none&security=tls&sni=fr-free.fastestrelay.com&fp=qq&type=ws&host=fr-free.fastestrelay.com&path=%2F700gvl#Channel%20%3A%20%40proxy_kafee\nvless://8e626387-6fc8-4d3c-9877-dc1fbaf2bc68@ipfast.kingmna.com:443?encryption=none&security=tls&sni=cdn.akamai.steamstatic.com&fp=ios&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&type=ws&host=netherji.global.ssl.fastly.net.&path=%2F#Channel%20%3A%20%40proxy_kafee\nvless://8e626387-6fc8-4d3c-9877-dc1fbaf2bc68@ipfast.kingmna.com:443?encryption=none&security=tls&sni=cdn.akamai.steamstatic.com&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&type=ws&host=nazunidi375.global.ssl.fastly.net.&path=%2F#Channel%20%3A%20%40proxy_kafee\nvmess://eyJhZGQiOiI2Ny4yMjAuODUuNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQ2hhbm5lbCA6IEBwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=\nvless://6abc3808-efe4-4a10-81dd-d1631d00cecb@logout.spacecdn.ir:1928?encryption=mlkem768x25519plus.native.0rtt.gB7_1-uA58uAJCnJBGsjIbb143pyetaqMjs83B4vhho&flow=xtls-rprx-vision&security=tls&sni=login.zanjanphone.ir&fp=chrome&type=ws&host=login.zanjanphone.ir&path=%2Fsignout#Channel%20%3A%20%40proxy_kafee\nvmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6ImxlYXJuLmhlYWx0aGNhcmVqb2JzaHViZW5oYW5jZW1lZGljYWxwcm9mZXNzaW9uYWxza2lsbHN0b2RheS5jb20iLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjE4MDAwIiwicHMiOiJDaGFubmVsIDogQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6ImxlYXJuLmhlYWx0aGNhcmVqb2JzaHViZW5oYW5jZW1lZGljYWxwcm9mZXNzaW9uYWxza2lsbHN0b2RheS5jb20iLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=\nvless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&fp=firefox&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&type=tcp&headerType=none#Channel%20%3A%20%40proxy_kafee\n\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
-      "views": "2.26K",
-      "reactions": [],
-      "images": [],
-      "videos": []
-    },
-    {
-      "id": 49138,
-      "time": "2026-11-28T10:05:37+00:00",
-      "text": "‼️هشدار شرکت ملی گاز نسبت به قطع گاز در 11 استان:\n\n11 استان درگیر بحران تامین گاز خواهند بود و رشد مصرف خانگی می‌تواند به محدودیت بیشتر صنایع و قطع گاز در برخی استان‌ها ختم شود.\n\n🔥 پروکسی 🔥 پروکسی 🔥 پروکسی 🔥\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "7.06K",
-      "reactions": [],
-      "images": [],
-      "videos": []
-    },
-    {
-      "id": 49137,
-      "time": "2026-11-28T09:56:22+00:00",
-      "text": "🚨🚨گزارش صدای انفجار در بندر عباس.\n\n\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "7.7K",
-      "reactions": [],
-      "images": [],
-      "videos": []
-    },
-    {
-      "id": 49136,
-      "time": "2026-11-28T09:47:24+00:00",
-      "text": "‼️🇺🇸 سنتکام: حرفای فرمانده نیروی دریایی ارتش جمهوری اسلامی سراسر ساختگی و دروغه\n\n\n🔥 پروکسی 🔥 پروکسی 🔥\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "8.16K",
-      "reactions": [],
-      "images": [],
-      "videos": []
-    },
-    {
-      "id": 49135,
-      "time": "0:47",
-      "text": "🚨🚨🚨کلیپ پخش شده از فعالیت موساد در تهران \n\n\n🔥 پروکسی 🔥 پروکسی 🔥\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "8.74K",
-      "reactions": [],
-      "images": [],
-      "videos": [
-        "data/media/proxy_kafee_49135_2388bc8c.mp4"
-      ]
-    },
-    {
-      "id": 49134,
-      "time": "2026-11-28T08:38:52+00:00",
-      "text": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.154.113:8443?encryption=none&security=tls&sni=freeceshi6.frii.site&fp=chrome&type=ws&host=freeceshi6.frii.site&path=%2Fproxyip%3DProxyIP.JP.CMLiussss.net#Channel%20%3A%20%40proxy_kafee\nss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@158.173.20.208:443?#Channel%20%3A%20%40proxy_kafee\nvless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?encryption=none&flow=xtls-rprx-vision&security=reality&sni=fuck.rkn&fp=firefox&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&sid=01&type=tcp&headerType=none#Channel%20%3A%20%40proxy_kafee\nvless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@37.16.74.36:2053?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.funda.nl&pbk=u8QY55NuwaED8-IEG2dw5G-VhmB6D5VSxfWhM38_XkA&sid=8807cf28&type=tcp&headerType=none#Channel%20%3A%20%40proxy_kafee\nvless://4748fc40-2026-4d6a-a64d-5dba4f7f6ef8@5.175.138.181:6789?encryption=none&flow=xtls-rprx-vision&security=reality&sni=orvexe.app&pbk=45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw&type=tcp&headerType=none#Channel%20%3A%20%40proxy_kafee\nvless://b1758b10-8da1-4791-a1b3-44a77deea1ed@91.107.161.108:2083?encryption=none&security=reality&sni=filimo.com&pbk=JlT5hMexc6DZAB9b6mvDElHbbbdw27cBb5oxQ4TVPh8&sid=05ae5a&type=tcp&headerType=none#Channel%20%3A%20%40proxy_kafee\nvless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.240.125.12:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v2-6b09ce88.vmagnum.win&fp=ios&type=tcp&headerType=none#Channel%20%3A%20%40proxy_kafee\nss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443?#Channel%20%3A%20%40proxy_kafee\nvless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190?encryption=none&flow=xtls-rprx-vision&security=reality&sni=aws.amazon.com&fp=chrome&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno&type=tcp&headerType=none#Channel%20%3A%20%40proxy_kafee\nss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@37.19.198.244:443?#Channel%20%3A%20%40proxy_kafee\nss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@37.19.198.243:443?#Channel%20%3A%20%40proxy_kafee\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUeVdJeTZwYWlGVVg@38.99.82.34:443?#Channel%20%3A%20%40proxy_kafee\nvmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJDaGFubmVsIDogQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMQ3Zwcy0xOTktMTY4LTEzNi0xOTMtYmFrODQ0Mw@49.51.39.148:443?#Channel%20%3A%20%40proxy_kafee\n\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
-      "views": "9.18K",
-      "reactions": [],
-      "images": [],
-      "videos": []
-    },
-    {
-      "id": 49133,
-      "time": "0:12",
-      "text": "🚨🚨 اعتصاب بازاریان تهران شروع شده و بازار پر از مامورای امنیتی شده.\n\n🔥 پروکسی 🔥 پروکسی 🔥\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "10.3K",
-      "reactions": [],
-      "images": [],
-      "videos": [
-        "data/media/proxy_kafee_49133_f0803643.mp4"
-      ]
-    },
-    {
-      "id": 49132,
-      "time": "2026-11-28T07:40:53+00:00",
-      "text": "🛑!! جنتی ایزی لایف: ما را خدا فرستاده است برای نجات کره زمین.\n\n🔥 پروکسی 🔥 پروکسی 🔥\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "10.1K",
-      "reactions": [],
-      "images": [],
-      "videos": []
-    },
-    {
-      "id": 49131,
-      "time": "2:17",
-      "text": "🔴‼️سخنران تجمعات شبانه :\n‼️غذا ببرید برای همسایه‌هاتون تا گرسنه نمونن وگرنه بچه‌هاشون برای اعتراض می‌ریزند توی خیابون‌ها\n\n\n🔥 پروکسی 🔥 پروکسی 🔥 پروکسی 🔥\n\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "11.3K",
-      "reactions": [],
-      "images": [],
-      "videos": []
-    },
-    {
-      "id": 49130,
-      "time": "0:27",
-      "text": "👑🫀☀️🦁\n\n🔥 پروکسی 🔥 پروکسی 🔥\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛\n\n#جاوید_خاندان_ایرانساز_پهلوی\n\n#جاوید_شاه \n#ایران\n#شاهزاده",
-      "views": "10.8K",
-      "reactions": [],
-      "images": [],
-      "videos": [
-        "data/media/proxy_kafee_49130_50d2c69e.mp4"
-      ]
     }
   ]
 }
