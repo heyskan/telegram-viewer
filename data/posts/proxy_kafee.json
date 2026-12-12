@@ -1,12 +1,104 @@
 {
   "channel": "proxy_kafee",
-  "last_update": "2026-12-11 16:05:09",
+  "last_update": "2026-12-12 08:13:22",
   "posts": [
+    {
+      "id": 49902,
+      "time": "2026-12-12T08:03:23+00:00",
+      "text": "vmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJiajFhYTJ6eWp4eWFteXVrLnYuM2Rucy52aXAiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvd3Mtdm1lc3MiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IvCfh7rwn4e4VVNfMjFfQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==\nvmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiLwn4em8J+HuUFUXzIyX0Bwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=\nvmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJiajFhYTJ6eWp4eWFteXVrLnYuM2Rucy52aXAiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvd3Mtdm1lc3MiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IvCfh7rwn4e4VVNfMjNfQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6ImJqMWFhMnp5anh5YW15dWsudi4zZG5zLnZpcCIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==\nvmess://eyJhZGQiOiIyMTYuMTA2LjE4Ny4xMzciLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6ImF2Z29iZWF0Lm9yZyIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xpbmt2d3MiLCJwb3J0IjoiNDQzIiwicHMiOiLwn4ep8J+HqkRFXzI0X0Bwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiJhdmdvYmVhdC5vcmciLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIifQ==\nvmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvP1RFTEVHUkFNLStCMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi0tVEVMRUdSQU0iLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+HpvCfh7lBVF8yNV9AcHJveHlfa2FmZWUiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.66:8080?#Channel%20%3A%20%40proxy_kafee\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.195:8080?#Channel%20%3A%20%40proxy_kafee\nvless://4bc774b9-d313-4db1-badf-8c11fca077ac@hozix.ge.takrah.xyz:22?encryption=mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE&security=none&type=tcp&headerType=http&host=hubspot.com#Channel%20%3A%20%40proxy_kafee\nvmess://eyJhZGQiOiJsZXZpa28tYXQ1OTM5LnNob3BpbmdnZ2cuaXIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkNoYW5uZWwgOiBAcHJveHlfa2FmZWUiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443?#Channel%20%3A%20%40proxy_kafee\nss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443?#Channel%20%3A%20%40proxy_kafee\nvless://77fe9ae4-4f51-407e-bfe5-26ea32988f98@103.112.70.144:42812?encryption=none&security=reality&sni=pl3.jetstoreapp.ru&fp=firefox&pbk=rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E&sid=d43a51d6b0196f97&type=grpc&authority=&serviceName=9d0812dacc59&mode=gun#Channel%20%3A%20%40proxy_kafee\nvmess://eyJhZGQiOiIxMDQuMjEuMy45OSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwb3J0IjoiNDQzIiwicHMiOiJDaGFubmVsIDogQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9\nss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.18:19999?#Channel%20%3A%20%40proxy_kafee\n\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
+      "views": "580",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49901,
+      "time": "0:15",
+      "text": "⁨ ⁨ من برای این سرزمین میجنگم ✌🏻 برای بازگشت شاهزاده رضا پهلوی میجنگم 🤍⁩⁩\n\n🔥 پروکسی 🔥 پروکسی 🔥 پروکسی 🔥\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
+      "views": "2.74K",
+      "reactions": [],
+      "images": [],
+      "videos": [
+        "data/media/proxy_kafee_49901_1af00b26.mp4"
+      ]
+    },
+    {
+      "id": 49900,
+      "time": "4:50",
+      "text": "طرح آمریکا و اسرائیل:\nسناریوی صدام برای ایران\n\nدوستان کاری به جهتش ندارم فقط و فقط تحلیلش گذاشتم \n🔥 پروکسی 🔥 پروکسی 🔥\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
+      "views": "4.29K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49898,
+      "time": "2026-12-12T05:47:29+00:00",
+      "text": "کانفیگ sing box جدید \n📱دانلود برنامه sing box\n\nلینک گیت هاب \n\n@singbox1\n\n#singbox\n\nهمه اپراتورها",
+      "views": "5.08K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49897,
+      "time": "2026-12-12T05:02:53+00:00",
+      "text": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.185:8080#Channel%20%3A%20%40proxy_kafee%20\nvless://4bc774b9-d313-4db1-badf-8c11fca077ac@hozix.ge.takrah.xyz:22?security=none&encryption=mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE&host=hubspot.com&headerType=http&type=tcp#Channel%20%3A%20%40proxy_kafee%20\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.187:8080#Channel%20%3A%20%40proxy_kafee%20\nvless://864d04fe-b664-431a-fdc4-455ded6c8938@46.203.233.70:15785?security=reality&encryption=none&pbk=mRKBERszJtP2vL6peLVkAsTrnRJdbRigzUjYvb-K534&headerType=none&fp=chrome&spx=%2F&type=tcp&sni=dl.google.com#Channel%20%3A%20%40proxy_kafee%20\nvmess://eyJhZGQiOiIxNTUuMTAzLjcwLjE5NSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI4MjY0OGI1Yi1iMDFmLTRiZWUtYjlkZC0yNjAxNDRmZTZiZTQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjI2Nzc5IiwicHMiOiJDaGFubmVsIDogQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==\nvless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#Channel%20%3A%20%40proxy_kafee%20\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#Channel%20%3A%20%40proxy_kafee%20\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.157:8080#Channel%20%3A%20%40proxy_kafee%20\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.206:8080#Channel%20%3A%20%40proxy_kafee%20\nvless://04812b68-47ad-48ee-b96d-ab9127679634@147.45.61.144:443?security=reality&encryption\n=none&pbk=tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=s2.frenchymyrsep.click&sid=b725584749527b07#%F0%9F%87%B3%F0%9F%87%B1NL_16_%40proxy_kafee\nvmess://eyJhZGQiOiIzOC4yMi4xNy44OSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh7rwn4e4VVNfMTdfQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9\nvmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IvCfh7rwn4e4VVNfMThfQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6ImRvd24tY2RuLmRpbmd0YWxrLmNvbSIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==\nvmess://eyJhZGQiOiIxNTguNTEuMTIzLjM0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJhdmdvYmVhdC5vcmciLCJpZCI6ImVlNzE2MjM4LTA4MDgtNGRiNS1hNmJlLTE0NWRhYjQ3NTExNCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii9saW5rdndzIiwicG9ydCI6IjQ0MyIsInBzIjoi8J+HqPCfh6ZDQV8xOV9AcHJveHlfa2FmZWUiLCJzY3kiOiJhdXRvIiwic25pIjoiYXZnb2JlYXQub3JnIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIn0=\nvmess://eyJhZGQiOiIxNjcuODguNjMuNDciLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiLwn4e68J+HuFVTXzIwX0Bwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
+      "views": "5.61K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49896,
+      "time": "2026-12-11T20:55:42+00:00",
+      "text": "درود بر خانواده بزرگ کافه پروکسی متصل ری اکشن و پخش کانفیگ باشما🙏❤️",
+      "views": "9.73K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49891,
+      "time": "2026-12-11T20:54:17+00:00",
+      "text": "#openvpn\n#کانفیگ #config\n#فیلترشکن\nکانفیگ open vpn 😈\n\nدانلود فایل برنامه open vpn\n\nدانلود برای آیفون \n\nحتما آپدیت کنید از گوگل پلی ❤️‍🔥\n\nخطا retry داد ۴ الی ۵ بزنید روی retry وصل میشه 🌹",
+      "views": "9.77K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49888,
+      "time": "2026-12-11T20:46:03+00:00",
+      "text": "vmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4e68J+HuFVTXzM2X0Bwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=\nvmess://eyJhZGQiOiIxNDkuODguMTA3LjUxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+HuPCfh6xTR18zN19AcHJveHlfa2FmZWUiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=\nvmess://eyJhZGQiOiIxOTIuOS4yNTAuMjQxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJhdmdvYmVhdC5vcmciLCJpZCI6ImVlNzE2MjM4LTA4MDgtNGRiNS1hNmJlLTE0NWRhYjQ3NTExNCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii9saW5rdndzIiwicG9ydCI6IjQ0MyIsInBzIjoi8J+HuvCfh7hVU18zOF9AcHJveHlfa2FmZWUiLCJzY3kiOiJhdXRvIiwic25pIjoiYXZnb2JlYXQub3JnIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIn0=\nvmess://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoiem9vbS51cyIsImlkIjoiMDViOGM3ODMtN2Y1OS00N2Y5LTk5MjMtMDZhNDY1Njc5ZjZhIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLyIsInBvcnQiOiI4MCIsInBzIjoi8J+Hr/Cfh7VKUF8zOV9AcHJveHlfa2FmZWUiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Ii0tLSIsInYiOiIyIn0=\nvmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ3d3cuOTEzMzQ1NjUueHl6IiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4e68J+HuFVTXzQwX0Bwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
+      "views": "10.1K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49887,
+      "time": "2026-12-11T19:08:44+00:00",
+      "text": "🛑رئیس اداره گاز آق قلا:\n\nلباس گرم بپوشید و پرده ضخیم بزنید\n\n🔥 پروکسی 🔥 پروکسی 🔥\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
+      "views": "13.2K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 49885,
+      "time": "2026-12-11T18:18:55+00:00",
+      "text": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.217:8080?#Channel%20%3A%20%40proxy_kafee\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:8080?#Channel%20%3A%20%40proxy_kafee\nvless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?encryption=none&flow=xtls-rprx-vision&security=reality&sni=fuck.rkn&fp=firefox&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&sid=01&type=tcp&headerType=none#Channel%20%3A%20%40proxy_kafee\nvless://20ca5934-3105-4861-a978-bce91b0561c8@185.147.159.84:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=chrome&pbk=AAlIIQrhzU8TznI-o3ShM0SM6bXXAv4iFsxUdiXQH3I&sid=cac78cc52714d871&type=tcp&headerType=none#Channel%20%3A%20%40proxy_kafee\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.168:8080?#Channel%20%3A%20%40proxy_kafee\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.187:8080?#Channel%20%3A%20%40proxy_kafee\nvmess://eyJhZGQiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLCJpZCI6ImJhMTExNmUyLThjMmYtNGUzZC04ZTUwLWM5NTQzNjBjZjk3MCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii90cnV0aCIsInBvcnQiOiI0NDMiLCJwcyI6IkNoYW5uZWwgOiBAcHJveHlfa2FmZWUiLCJzY3kiOiJhdXRvIiwic25pIjoid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIifQ==\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.66:8080?#Channel%20%3A%20%40proxy_kafee\nss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443?#Channel%20%3A%20%40proxy_kafee\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.61:8080?#Channel%20%3A%20%40proxy_kafee\nss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443?#Channel%20%3A%20%40proxy_kafee\nvless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?encryption=none&flow=xtls-rprx-vision&security=reality&sni=fuck.rkn&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&sid=01&type=tcp&headerType=none#Channel%20%3A%20%40proxy_kafee\n\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
+      "views": "13.7K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
     {
       "id": 49884,
       "time": "2026-12-11T14:28:27+00:00",
       "text": "✅ سرور های جدید اختصاصی Obsf4 برای Invizible Pro\nقابلیت اتصال در شرایط سخت اینترنتی\n\n🔹 آدرس پل های جدید:\nobfs4 195.201.1.0:32875 D5AD7929E2FB96675E6AB4013F438FC987D32763 cert=yt9zIS/Ny88k3xzKbP/LBWiUwFBkaIMA1MW0cWpodw8QEIw7FKl5RAwYNlmp+DieXJAYCg iat-mode=0\nobfs4 185.177.207.222:11222 12E3984C990EB63EE5268A32385FA57D9CFCB778 cert=6exDi38qI/BFHOgWNO7frIltJRRR+6zToYEEhZ2vneVjSt4U/IZ9ySGAKlsbi59FULCoQQ iat-mode=1\nobfs4 185.177.207.192:12192 FC1A024DBB5537E2E61EA58BE4C1424050B81AE1 cert=vW2P/pi2eQVFDFDclESTrwoJQPsMGR/ccOAgXRoZE47E/AuML12ia6IO0L0Y+ec6LKzKTQ iat-mode=0\nobfs4 92.5.238.91:9030 F5B73268940918FE9E55AB7862697C2535B21F18 cert=vXfqWzvFK1vklHu0GsVXMup/FWi1vHElxYnezv4cwkuI1UGP0UaIMUtN48oU8Iuqnp+9aA iat-mode=0\n🔗 لینک دانلود Invizible Pro اندروید\n🔗  فیلم آموزش نحوه اتصال\n\n🍫@proxy_kafee☕",
-      "views": "3.41K",
+      "views": "15.2K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -15,7 +107,7 @@
       "id": 49883,
       "time": "2026-12-11T13:11:32+00:00",
       "text": "پیام بی‌بی‌ جون🇮🇱 به مردم ایران:\nمردم عزیز ایران، دوستتون دارم و از صمیم قلب بابت حمایت‌هاتون در تمام این مسیر ازتون ممنونم.\nنگران نباشید، من جایی نمیرم، ما همچنان به مبارزه با رژیم جنایتکار حاکم بر ایران ادامه میدیم\nشما ملتی باستانی، سربلند و استوار هستید و به کمک خدا، یه روز از بند این رژیم جنایتکار آزاد می‌شید\nبرای رسیدن به این هدف، در کنار هم تلاش می‌کنیم.\n\n🔥 پروکسی نت ملی 🔥\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "7.16K",
+      "views": "15.3K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -24,7 +116,7 @@
       "id": 49882,
       "time": "2026-12-11T13:08:49+00:00",
       "text": "داخل فایل 160 عدد سرور از تمام کشورها هست ری اکشن فراموش نکنید\nمخابرات و تمام اپراتورها \n\nبااین برنامه اجرا کنید PattNG👉👉 کیلیک کنید \n#ویتوری #v2box\n #pattNG\n\n@proxy_kafee",
-      "views": "6.79K",
+      "views": "13.9K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -33,7 +125,7 @@
       "id": 49881,
       "time": "2026-12-11T12:51:01+00:00",
       "text": "🔴🔴تایمز آو اسرائیل: نشست انتقال مسئولیت‌ها میان گادی آیزنکوت و بنیامین نتانیاهو آغاز شد. این نشست شامل ارائه گزارش‌های امنیتی و دیپلماتیک، بررسی چالش‌های جاری کشور و انتقال اطلاعات و مسئولیت‌های دفتر نخست‌وزیری است.\n\n🔥 پروکسی 🔥 پروکسی 🔥\n\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "7.65K",
+      "views": "13.8K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -42,63 +134,7 @@
       "id": 49877,
       "time": "2026-12-11T12:12:28+00:00",
       "text": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.204.18:19999#Channel%20%3A%20%40proxy_kafee%20\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.194:8080#Channel%20%3A%20%40proxy_kafee%20\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#Channel%20%3A%20%40proxy_kafee%20\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.157:8080#Channel%20%3A%20%40proxy_kafee%20\nvless://696811aa-dd70-00ff-83e8-fd1215cc62c0@dev.rivenbrook.com:22?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chess.com&headerType=http&type=tcp#Channel%20%3A%20%40proxy_kafee%20\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.62:8080#Channel%20%3A%20%40proxy_kafee%20\nvless://696811aa-dd70-00ff-83e8-fd1215cc62c0@cdn.vsida.ir:25565?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com&headerType=http&type=tcp#Channel%20%3A%20%40proxy_kafee%20\nvless://2330c45e-200c-44ea-a941-906fe0afa07d@5.83.134.143:256?security=reality&encryption=none&pbk=4DXdsee639zjirhZtFU4ULXNxAxMVgCTEyc75U2guSY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.site.quest&sid=be938d423a66c2d0#Channel%20%3A%20%40proxy_kafee%20\nvless://696811aa-dd70-00ff-83e8-fd1215cc62c0@play.rivenbrook.com:25565?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com&headerType=http&type=tcp#Channel%20%3A%20%40proxy_kafee%20\nvless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=%2FBetForward&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir#Channel%20%3A%20%40proxy_kafee%20\nvless://696811aa-dd70-00ff-83e8-fd1215cc62c0@raaz.vsida.ir:22?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chess.com&headerType=http&type=tcp#Channel%20%3A%20%40proxy_kafee%20\nvmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiY3AiOiIiLCJjcyI6IiIsImRpYWxNb2RlIjoiIiwiZXNyIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4e68J+HuFVTXzEzX0Bwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0dXQiOiIiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIifQ==\nvmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJjcCI6IiIsImNzIjoiIiwiZGlhbE1vZGUiOiIiLCJlc3IiOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvP1RFTEVHUkFNLStCMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi0tVEVMRUdSQU0iLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+HpvCfh7lBVF8xNV9AcHJveHlfa2FmZWUiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0dXQiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=\nvmess://eyJhZGQiOiI2Ny4yMjAuOTUuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImNwIjoiIiwiY3MiOiIiLCJkaWFsTW9kZSI6IiIsImVzciI6IiIsImZwIjoiIiwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh7rwn4e4VVNfMTRfQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHV0IjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9\n\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
-      "views": "9.22K",
-      "reactions": [],
-      "images": [],
-      "videos": []
-    },
-    {
-      "id": 49876,
-      "time": "2026-12-11T11:57:29+00:00",
-      "text": "داخل فایل 370 عدد سرور از تمام کشورها هست ری اکشن فراموش نکنید\nمخابرات و تمام اپراتورها \n\nبااین برنامه اجرا کنید PattNG👉👉 کیلیک کنید \n#ویتوری #v2box\n #pattNG\n\n@proxy_kafee",
-      "views": "9.14K",
-      "reactions": [],
-      "images": [],
-      "videos": []
-    },
-    {
-      "id": 49875,
-      "time": "2026-12-11T09:50:43+00:00",
-      "text": "🛑رسما تمام مدارس و دانشگاه‌های کشور مجازی شد.\n\n🔥 پروکسی 🔥 پروکسی 🔥 پروکسی 🔥 پروکسی 🔥 پروکسی 🔥\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "11.5K",
-      "reactions": [],
-      "images": [],
-      "videos": []
-    },
-    {
-      "id": 49874,
-      "time": "2026-12-11T09:03:55+00:00",
-      "text": "اپراتور ها متصل پرسرعت ری اکشن فراموش نکنید برای زیبایی گل روی خودتون💋❤️",
-      "views": "11.8K",
-      "reactions": [],
-      "images": [],
-      "videos": []
-    },
-    {
-      "id": 49864,
-      "time": "2026-12-11T09:03:28+00:00",
-      "text": "",
-      "views": "11.9K",
-      "reactions": [],
-      "images": [],
-      "videos": []
-    },
-    {
-      "id": 49863,
-      "time": "0:50",
-      "text": "vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiY3AiOiIiLCJjcyI6IiIsImRpYWxNb2RlIjoiIiwiZXNyIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4e68J+HuFVTXzZfQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR1dCI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==\nvmess://eyJhZGQiOiI2Ny4yMjAuODUuNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImNwIjoiIiwiY3MiOiIiLCJkaWFsTW9kZSI6IiIsImVzciI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoi8J+HuvCfh7hVU183X0Bwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0dXQiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=\nvmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiY3AiOiIiLCJjcyI6IiIsImRpYWxNb2RlIjoiIiwiZXNyIjoiIiwiZnAiOiIiLCJob3N0IjoiLz9UZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IvCfh7rwn4e4VVNfOF9AcHJveHlfa2FmZWUiLCJzY3kiOiJhdXRvIiwic25pIjoid3d3LnNlYXJjaG5hdGlvbndpZGVjYXJlZXJjaGFuZ2VoZWxwZXJhbmRndWlkYW5jZXRvZGF5LmNvbSIsInRscyI6IiIsInR1dCI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==\nvmess://eyJhZGQiOiIzOC4yMi4xNy44OSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiY3AiOiIiLCJjcyI6IiIsImRpYWxNb2RlIjoiIiwiZXNyIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh7rwn4e4VVNfOV9AcHJveHlfa2FmZWUiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0dXQiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=\nvmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiY3AiOiIiLCJjcyI6IiIsImRpYWxNb2RlIjoiIiwiZXNyIjoiIiwiZnAiOiIiLCJob3N0IjoiLz9UZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoi8J+HqPCfh6ZDQV8xMF9AcHJveHlfa2FmZWUiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHV0IjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9\nvmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImNwIjoiIiwiY3MiOiIiLCJkaWFsTW9kZSI6IiIsImVzciI6IiIsImZwIjoiIiwiaG9zdCI6ImxlYXJuLmhlYWx0aGNhcmVqb2JzaHViZW5oYW5jZW1lZGljYWxwcm9mZXNzaW9uYWxza2lsbHN0b2RheS5jb20iLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4eo8J+HpkNBXzI2X0Bwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiJsZWFybi5oZWFsdGhjYXJlam9ic2h1YmVuaGFuY2VtZWRpY2FscHJvZmVzc2lvbmFsc2tpbGxzdG9kYXkuY29tIiwidGxzIjoiIiwidHV0IjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9\nvmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiY3AiOiIiLCJjcyI6IiIsImRpYWxNb2RlIjoiIiwiZXNyIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4eo8J+HpkNBXzI5X0Bwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHV0IjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9\nvmess://eyJhZGQiOiIxMDMuMTQuMjcuMjA3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJjcCI6IiIsImNzIjoiIiwiZGlhbE1vZGUiOiIiLCJlc3IiOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh6fwn4e3QlJfMjhfQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHV0IjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9\n\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
-      "views": "9.62K",
-      "reactions": [],
-      "images": [],
-      "videos": [
-        "data/media/proxy_kafee_49863_b0aa2e13.mp4"
-      ]
-    },
-    {
-      "id": 49862,
-      "time": "2026-12-11T06:40:54+00:00",
-      "text": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#@proxy_kafee👑جاوید شاه  ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.157:8080#@proxy_kafee👑جاوید شاه  ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMW…",
-      "views": "10.3K",
+      "views": "14.8K",
       "reactions": [],
       "images": [],
       "videos": []
