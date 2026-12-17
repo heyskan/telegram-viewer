@@ -1,12 +1,93 @@
 {
   "channel": "proxy_kafee",
-  "last_update": "2026-12-17 06:03:48",
+  "last_update": "2026-12-17 12:32:40",
   "posts": [
+    {
+      "id": 50167,
+      "time": "2026-12-17T10:30:47+00:00",
+      "text": "vmess://eyJhZGQiOiI4Mi4xNTMuNjIuNzEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiLwn4ep8J+HqkRFXzFfQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9\nvmess://eyJhZGQiOiI4Mi4xNTMuNjIuMjYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiLwn4ep8J+HqkRFXzJfQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9\nvmess://eyJhZGQiOiIzOC4xMDcuMjI2LjE3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+HuvCfh7hVU18zX0Bwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==\nvmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4eo8J+HpkNBXzRfQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==\nvmess://eyJhZGQiOiIxNDkuMzQuMjQzLjI0NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh67wn4eqSUVfNV9AcHJveHlfa2FmZWUiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=\nvmess://eyJhZGQiOiJtdm5wbHVzYm90LnNhZmV6b25lLmN2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6Ik1vamlWUE4iLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjgwIiwicHMiOiLwn4ep8J+HqiBUZWxlZ3JhbSA6IEBwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=\nvmess://eyJhZGQiOiJzaGllbGRoZWFydC5zYWZlem9uZS5jdiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJNb2ppVlBOIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiI3MDcwIiwicHMiOiLwn4e58J+HtyBUZWxlZ3JhbSA6IEBwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=\nvmess://eyJhZGQiOiJvbnl4dnBuLmN2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjZjOTEyZGE4LWRkYjUtNDAzMS05OGE5LTAxYmMxZDFiZGNlNyIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiODAiLCJwcyI6IlRlbGVncmFtIPCfh6zwn4enQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==\n\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
+      "views": "3.06K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 50164,
+      "time": "2026-12-17T09:06:17+00:00",
+      "text": "",
+      "views": "5.34K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 50163,
+      "time": "2026-12-17T08:40:48+00:00",
+      "text": "🔴‼️کلاسهای دانشگاه خوارزمی در پردیس‌های تهران و کرج و دانشگاه شهید بهشتی تا پایان ترم غیرحضوری شد!\n \n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
+      "views": "6.82K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 50162,
+      "time": "2026-12-17T08:32:02+00:00",
+      "text": "https://bin.mudfish.net/r/981-3096-7313\n\nساب مخصوص چنل پروکسی کافه☝️☝️☝️\n\n🛑دانلود برنامه هیدیفای برای اجرا ساب🔥\n\n🛑 مخصوص ios👉👉👉🔥\n\n🍫@proxy_kafee☕",
+      "views": "6.67K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 50161,
+      "time": "2026-12-17T07:58:17+00:00",
+      "text": "#تایید_نشده\n#گزارش_کاربر \n\n🛑صدای فووووق وحشتناکی از بندر عباس شنیده شد معلوم نبود چیو زدن\n\n@proxy_kafee",
+      "views": "7.82K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 50160,
+      "time": "0:00",
+      "text": "🛑حتما این کلیپ نگاه کنید .....\n\n🔥 پروکسی 🔥 پروکسی 🔥 پروکسی 🔥\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛\n@officialrezapahlavi\n#جاوید_شاه",
+      "views": "8.03K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 50159,
+      "time": "2026-12-17T06:40:43+00:00",
+      "text": "https://bin.mudfish.net/r/682-4548-0534  ساب مخصوص چنل پروکسی کافه☝️☝️☝️  🛑دانلود برنامه هیدیفای برای اجرا ساب🔥  🛑 مخصوص ios👉👉👉🔥  🍫@proxy_kafee☕",
+      "views": "8.11K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 50158,
+      "time": "2026-12-17T06:22:16+00:00",
+      "text": "https://bin.mudfish.net/r/682-4548-0534\n\nساب مخصوص چنل پروکسی کافه☝️☝️☝️\n\n🛑دانلود برنامه هیدیفای برای اجرا ساب🔥\n\n🛑 مخصوص ios👉👉👉🔥\n\n🍫@proxy_kafee☕",
+      "views": "7.92K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 50155,
+      "time": "2026-12-17T06:15:52+00:00",
+      "text": "📶 هیدیفای  | hiddify 📶 \n\n📌 توی اپدیت جدید تعداد زیادی سرور رایگان اضافه شده\n\n#️⃣ مناسب برای اینستا و یوتیوب\n#️⃣سرعت دانلود و اپلود عالی\n#️⃣ مناسب اندروید و ایفون و ویندوز\n\n🔗 لینک دانلود از گوگل پلی:\n\nhttps://play.google.com/store/apps/details?id=app.hiddify.com\n\n🔗 لینک دانلود از اپ استور :\nhttps://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532\n\n➖➖➖➖➖➖➖➖\n\n🍫@proxy_kafee☕",
+      "views": "7.88K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
     {
       "id": 50154,
       "time": "0:35",
       "text": "👑 پیروز باد انقلاب شیروخورشید  ملت بزرگ ایران ☀️🦁\n\n🔥 پروکسی 🔥\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "1.73K",
+      "views": "7.98K",
       "reactions": [],
       "images": [],
       "videos": [
@@ -17,7 +98,7 @@
       "id": 50153,
       "time": "2026-12-17T04:39:44+00:00",
       "text": "vmess://eyJhZGQiOiJtdm5wbHVzYm90LnNhZmV6b25lLmN2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6Ik1vamlWUE4iLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjgwIiwicHMiOiLwn4ep8J+HqiBUZWxlZ3JhbSA6IEBwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=\nvmess://eyJhZGQiOiJzaGllbGRoZWFydC5zYWZlem9uZS5jdiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJNb2ppVlBOIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiI3MDcwIiwicHMiOiLwn4e58J+HtyBUZWxlZ3JhbSA6IEBwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=\nvmess://eyJhZGQiOiJvbnl4dnBuLmN2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjZjOTEyZGE4LWRkYjUtNDAzMS05OGE5LTAxYmMxZDFiZGNlNyIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiODAiLCJwcyI6IlRlbGVncmFtIPCfh6zwn4enQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
-      "views": "2.34K",
+      "views": "8.15K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -26,7 +107,7 @@
       "id": 50152,
       "time": "0:44",
       "text": "🛑بشنویم صحبت های مردم سال 57 خودتون نظر بدید داخل کامنت\n\n🔥 پروکسی 🔥 پروکسی 🔥 پروکسی 🔥\n#MohammadRezaShah #Pahlavi #IranHistory #جاوید_شاه #شاهنشاه_روحت_شاد\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "7.23K",
+      "views": "11.1K",
       "reactions": [],
       "images": [],
       "videos": [
@@ -37,7 +118,7 @@
       "id": 50151,
       "time": "2026-12-16T21:22:29+00:00",
       "text": "داخل فایل 280 عدد سرور از تمام کشورها هست ری اکشن فراموش نکنید\nمخابرات و تمام اپراتورها \n\nبااین برنامه اجرا کنید PattNG👉👉 کیلیک کنید \n#ویتوری #v2box\n #pattNG\n\n@proxy_kafee",
-      "views": "7.4K",
+      "views": "10.5K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -46,7 +127,7 @@
       "id": 50149,
       "time": "2026-12-16T20:43:29+00:00",
       "text": "vmess://eyJhZGQiOiI4Mi4xNTMuNjIuOCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh6nwn4eqREVfMTFfQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9\nvmess://eyJhZGQiOiIxNzIuMTExLjM4LjI0NiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIxMjcwIiwicHMiOiLwn4e68J+HuFVTXzEyX0Bwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==\nvmess://eyJhZGQiOiIxODUuMjIyLjIwMy42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IvCfh7Xwn4e5UFRfMTNfQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9\nvmess://eyJhZGQiOiI4Mi40MC41MS4xNSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiLwn4ez8J+HtE5PXzE0X0Bwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==\nvmess://eyJhZGQiOiI4Mi4xNTIuMTkyLjExMCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh6fwn4eqQkVfMTVfQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9\nvmess://eyJhZGQiOiJtdm5wbHVzYm90LnNhZmV6b25lLmN2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6Ik1vamlWUE4iLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjgwIiwicHMiOiLwn4ep8J+HqiBUZWxlZ3JhbSA6IEBwcm94eV9rYWZlZSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=\n\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
-      "views": "9.29K",
+      "views": "11.9K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -55,7 +136,7 @@
       "id": 50146,
       "time": "2026-12-16T20:39:15+00:00",
       "text": "#openvpn\n#کانفیگ #config\n#فیلترشکن\nکانفیگ open vpn 😈\n\nدانلود فایل برنامه open vpn\n\nدانلود برای آیفون \n\nحتما آپدیت کنید از گوگل پلی ❤️‍🔥\n\nخطا retry داد ۴ الی ۵ بزنید روی retry وصل میشه 🌹",
-      "views": "9.3K",
+      "views": "12K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -64,25 +145,7 @@
       "id": 50143,
       "time": "2026-12-16T19:51:51+00:00",
       "text": "متصل تمام اپراتورها 🙏",
-      "views": "9.46K",
-      "reactions": [],
-      "images": [],
-      "videos": []
-    },
-    {
-      "id": 50133,
-      "time": "2026-12-16T19:51:40+00:00",
-      "text": "",
-      "views": "9.65K",
-      "reactions": [],
-      "images": [],
-      "videos": []
-    },
-    {
-      "id": 50132,
-      "time": "2026-12-16T18:08:48+00:00",
-      "text": "🛑 فارس:\n\nتمامی کلاس‌های دانشگاه تهران تا پایان ترم جاری مجازی شد\n\n🔥 پروکسی 🔥\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "11.8K",
+      "views": "11.6K",
       "reactions": [],
       "images": [],
       "videos": []
