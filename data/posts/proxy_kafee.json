@@ -1,12 +1,48 @@
 {
   "channel": "proxy_kafee",
-  "last_update": "2026-12-29 04:20:12",
+  "last_update": "2026-12-29 12:44:42",
   "posts": [
+    {
+      "id": 50761,
+      "time": "2026-12-29T12:06:10+00:00",
+      "text": "vless://5cddd303-5908-4838-b90f-edc5044ff969@179.253.160.51:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=nl20.zelviroi.org&fp=edge&pbk=ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE&sid=d81829213f791f06&type=tcp&headerType=none&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%201\nvmess://eyJ2IjoiMiIsInBzIjoiQHByb3h5X2thZmVlINis2KfZiNuM2K8g2LTYp9mHIPCfkZEgMiIsImFkZCI6Ind3dy5ncHRjbG91ZGFpLmNvbSIsInBvcnQiOiI0NDMiLCJpZCI6ImU3MGE1YjcwLWY2M2MtNDQ1MC1hZjhiLTk0OTkwY2RmODBjMCIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsInBhdGgiOiIvdHJ1dGgiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ3d3cuZ3B0Y2xvdWRhaS5jb20iLCJhbHBuIjoiIiwiZnAiOiIiLCJpbnNlY3VyZSI6IjAiLCJ2Y24iOiIiLCJwY3MiOiIifQ==\nvless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?encryption=none&security=tls&sni=bc28780a.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%203\nvless://3c82bbe9-ad4c-4c13-a0d7-da693881b02f@194.164.31.175:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=apple.com&fp=chrome&pbk=Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E&sid=a8f46df4&type=tcp&headerType=none#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%204\nvless://a5842ead-4a3a-48fb-8bf8-40b8cabcb948@3.69.57.134:443?encryption=none&security=tls&sni=aws100-e525.ir-learn.com&fp=chrome&alpn=http%2F1.1&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%205\nvless://ef8ced2d-38a2-456a-95bc-a4b4ffebf097@108.165.164.112:9443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=z3RLIQX-j_dCv4yBY0nKm5Kg0HQ5vaJ4PnnH9z7WME4&sid=24ac30913687cca6&type=tcp&headerType=none#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%206\nvless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.4.34:443?encryption=none&security=tls&sni=bc28780a.ferrin.uk&fp=firefox&type=xhttp&path=%2F&mode=auto#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%207\nvless://9f6cb107-93db-4b1a-baf8-8b557d9f0921@leviko-nl1622.shopingggg.ir:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.asus.com&pbk=JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8&sid=b79e34c67850ba15&type=tcp&headerType=none#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%208\nvless://67eb6b17-7797-4ded-bf52-423c4c5f6cbd@50.117.15.225:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.foxsports.com&fp=chrome&pbk=G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY&sid=91af08b1ce1f&type=tcp&headerType=none#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%209\nvless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?encryption=none&security=tls&sni=arubcheck2.footballfantasyforum.com&fp=chrome&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2010\nvless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.101.42:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2011\nvless://41e54103-6c7e-44b3-86f1-5b052e09c312@188.114.99.0:443?encryption=none&security=tls&sni=baipiao-ddz.pages.dev&fp=chrome&alpn=http%2F1.1&type=ws&host=baipiao-ddz.pages.dev&path=%2F%3Fed%3D2048#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2012\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
+      "views": "1.37K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 50760,
+      "time": "2026-12-29T09:43:39+00:00",
+      "text": "🛑صداوسیما: گوجه نخورید مگه نمیبینید مردم فلسطین اب هم ندارن برای خوردن؟\n\n\n🔥 پروکسی 🔥 پروکسی 🔥 پروکسی 🔥\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
+      "views": "7.61K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 50758,
+      "time": "2026-12-29T09:26:50+00:00",
+      "text": "ss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ@82.38.31.61:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%201\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%202\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.220:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%203\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.199:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%204\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%205\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.211:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%206\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.193:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%207\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%208\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.180:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%209\nvmess://eyJhZGQiOiI4Ny44Mi42MS4zNSIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOjEyNzAsInBzIjoiQHByb3h5X2thZmVlINis2KfZiNuM2K8g2LTYp9mHIPCfkZEg8J+HrPCfh6cgMTAiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJuYW1lIjoiQGZhc3RrYW5maWcifQ==\nvmess://eyJhZGQiOiI4Ny44Mi42MS43OCIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOjExMzcxLCJwcyI6IkBwcm94eV9rYWZlZSDYrNin2YjbjNivINi02KfZhyDwn5GRIPCfh6zwn4enIDExIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIiwibmFtZSI6IkBmYXN0a2FuZmlnIn0=\nvmess://eyJhZGQiOiIxODguMTkxLjExMS41NiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJAcHJveHlfa2FmZWUg2KzYp9mI24zYryDYtNin2Ycg8J+RkSDwn4es8J+HpyAxMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==\nvmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJAcHJveHlfa2FmZWUg2KzYp9mI24zYryDYtNin2Ycg8J+RkSDwn4e68J+HuCAxMyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIifQ==\nvmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiLz8tLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS1ARmVhcl9Db25maWctLS0iLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkBwcm94eV9rYWZlZSDYrNin2YjbjNivINi02KfZhyDwn5GRIPCfh7rwn4e4IDE0Iiwic2N5IjoiYWVzLTEyOC1nY20iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=\n\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee",
+      "views": "7.51K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
+    {
+      "id": 50757,
+      "time": "2026-12-29T05:54:06+00:00",
+      "text": "✅ سرور های جدید اختصاصی Obsf4 برای Invizible Pro\nقابلیت اتصال در شرایط سخت اینترنتی\n\n🔹 آدرس پل های جدید:\nobfs4 91.227.77.214:443 6073AFB4A7F6735A6FAC54AA26605DD74C4883A9 cert=qQq/oLt10uICnF8hYqUZpiJ2HZlKMoaW5NrqCCNcTvc8bXUlP+kE++IleQ9lQduj/x3kRg iat-mode=0\nobfs4 185.177.207.222:11222 12E3984C990EB63EE5268A32385FA57D9CFCB778 cert=6exDi38qI/BFHOgWNO7frIltJRRR+6zToYEEhZ2vneVjSt4U/IZ9ySGAKlsbi59FULCoQQ iat-mode=1\nobfs4 82.149.227.123:443 1B000C5FB918CABE101C5E59BF3154FF9FB425E0 cert=5LxN1ihJQMYcPrQaNaek+bYbivvfZJTFpFhhNPUHEWHRxxrDd8UGu6AagC7sEUYK6yhqUg iat-mode=0\nobfs4 91.240.254.94:33022 7584C4B57C97A28F271F77D267BA24DA26DBE7D4 cert=M5WlQuoWOfePsLHLRUurmFGGcof+Hitbg5rMVc5gY/TXjlf320mmCI+3yyXSSMgkiqD/ZA iat-mode=0\n🔗 لینک دانلود Invizible Pro اندروید\n🔗  فیلم آموزش نحوه اتصال\n\n🍫@proxy_kafee☕",
+      "views": "9.48K",
+      "reactions": [],
+      "images": [],
+      "videos": []
+    },
     {
       "id": 50756,
       "time": "2026-12-29T03:12:19+00:00",
       "text": "✅ آیپی شیروخورشید🕯️🖤18.19\n\n2.16.16.185\n2.16.1.200\n2.16.106.28\n2.16.6.28\n2.16.106.18\n2.18.190.26\n184.26.3.238\n2.16.6.32\n184.25.102.91\n2.21.2.10\n2.19.248.35\n95.101.29.51\n95.101.137.87\n96.17.5.157\n2.19.183.61\n184.24.77.25\n2.21.2.43\n96.16.249.50\n2.23.97.234\n2.18.190.76\n104.68.103.205\n2.23.237.173\n2.16.164.10\n2.16.106.34\n2.18.190.13\n184.28.220.2\n2.19.252.149\n2.20.169.83\n2.23.210.15\n23.220.72.69\n184.29.29.114\n2.23.167.185\n2.19.13.78\n96.17.206.201\n2.23.90.35\n104.69.222.105\n2.23.167.227\n2.20.255.113\n2.18.190.7\n2.23.89.83\n2.23.167.26\n2.23.167.144\n2.23.210.8\n2.19.196.224\n184.86.103.142\n2.16.16.198\n2.20.12.86\n2.19.204.201\n2.17.100.145\n2.23.154.33\n104.66.91.40\n96.16.248.146\n184.24.57.13\n184.51.252.151\n2.20.255.10\n2.23.7.8\n2.16.10.162\n2.16.1.147\n2.16.1.192\n2.16.1.152\n2.16.16.182\nSNI\nfda.gov\ngit-scm.com\nmailchimp.com\ndhs.gov\n♦️ دانلود\n\n@proxy_kafee",
-      "views": "1.39K",
+      "views": "10.2K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -15,7 +51,7 @@
       "id": 50755,
       "time": "2026-12-29T03:04:28+00:00",
       "text": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@154.47.19.43:19999#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%201\nss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.182:443#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%202\nss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.50.214.4:19999#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%203\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.193:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%204\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.220:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%205\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.157:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%206\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%207\nss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@154.47.19.38:19999#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%208\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.189:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%209\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.223:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2010\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.219:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2011\nss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6TjFuZmREaGg2cVI1Z2tndi96K0FCMHJVMnQzemtLRE0ydlNXUTJrSzRhVT0@108.131.254.105:443#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2012\nss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.71.124:19999#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2013\nss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6UCtOc1ZpTUNQdHZYbFpnWEk1U1NsR3ByZTdLN0J1Y1k4Ky91eDArSmViYz0@18.202.223.48:443#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2014\nss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@8.211.117.182:443#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2015\nss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@43.114.183.95:443#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2016\nss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@134.195.199.25:19999#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2017\nvmess://eyJhZGQiOiI2Mi42MC4xNDYuODMiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1tZWhyb3NhYm9yYW4iLCJpZCI6IjJlNTYxZjg1LWIwYmYtNGEzMS04OTg4LTg2ZmFiZmVmMTNmNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiNTA1MCIsInBzIjoiQHByb3h5X2thZmVlINis2KfZiNuM2K8g2LTYp9mHIPCfkZ\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
-      "views": "1.5K",
+      "views": "9.84K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -24,7 +60,7 @@
       "id": 50754,
       "time": "2026-12-29T02:35:33+00:00",
       "text": "کانفیگ sing box جدید \n📱دانلود برنامه sing box\n\nلینک گیت هاب \nروش پینگ گرفتن از سرورها\n\n@singbox1\n\n#singbox\n\nهمه اپراتورها\nصبرکنید تا سرورها بیاد بالا سرعت عالی",
-      "views": "1.69K",
+      "views": "9.63K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -33,7 +69,7 @@
       "id": 50753,
       "time": "2026-12-29T02:10:00+00:00",
       "text": "آپدیت جدید کلاینت شیر و خورشید  اندروید 2026.12.28\n\nhttps://github.com/shirokhorshid/shirokhorshid-android/releases/",
-      "views": "1.86K",
+      "views": "8.69K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -42,7 +78,7 @@
       "id": 50745,
       "time": "2026-12-28T20:27:51+00:00",
       "text": "#openvpn\n#کانفیگ #config\n#فیلترشکن\nکانفیگ open vpn 😈\n\nدانلود فایل برنامه open vpn\n\nدانلود برای آیفون \n\nحتما آپدیت کنید از گوگل پلی ❤️‍🔥\n\nخطا retry داد ۴ الی ۵ بزنید روی retry وصل میشه 🌹l",
-      "views": "5.62K",
+      "views": "10.7K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -51,7 +87,7 @@
       "id": 50744,
       "time": "2026-12-28T19:35:36+00:00",
       "text": "✅آیپی شیرو خورشید 🦁 ☀️ 👑 \n23.227.60.201:443\n172.65.0.135:443\n162.159.46.230:443\n104.18.40.6:443\n104.17.223.3:443\n104.16.229.81:443\n104.18.201.207:443\n104.25.120.178:443\n104.16.141.254:443\n104.21.15.169:443\n185.143.232.99:443\n185.143.232.122:443\n162.159.26.129:443\n162.251.82.185:443\n172.64.152.188:443\n172.64.155.111:443\n104.18.33.54:443\n188.42.88.180:443\n185.176.26.65:443\n104.16.151.3:443\n185.143.233.127:443\n108.162.192.147:443\n8.39.125.20:443\n172.64.35.176:443\n162.159.61.62:443\n162.159.21.115:443\n104.18.45.123:443\n104.254.140.80:443\n5.226.181.67:443\n104.24.136.221:443\n2.23.168.250\n2.23.168.254\n2.23.170.80\n2.188.21.240\n2.21.2.26\n2.21.2.65\n2.21.2.106\n2.23.168.7\n2.23.168.47\n2.23.168.96\n2.23.168.144\n2.23.168.174\n2.23.168.213\n5.160.13.85\n5.160.128.142\n23.58.95.153\n23.221.28.5\n31.214.169.244\n37.191.76.110\n37.191.95.70\n37.255.133.30\n46.32.31.30\n50.7.4.107\n50.7.4.243\n50.7.4.244\n50.7.5.85\n63.141.252.203\n65.109.34.234\n78.39.234.140\n78.157.41.60\n80.191.243.226\n81.12.72.218\n81.91.145.2\n94.130.13.19\n109.72.197.1\n142.54.178.211\n151.101.64.223\n164.138.17.122\n172.234.159.32\n172.237.145.27\n178.252.128.66\n185.50.37.52\n185.88.178.196\n185.109.61.27\n185.137.25.214\n185.141.106.238\n185.208.174.167\n185.208.175.228\n185.255.91.60\n31.214.169.244\n185.109.61.27\n46.32.31.30\n37.255.133.30\n37.191.76.110\n80.191.243.226\n185.141.106.238\n81.12.72.218\n37.191.95.70\n63.141.252.203\n142.54.178.211\n5.160.13.85\n178.252.128.66\n94.130.13.19\n2.23.168.254\n2.23.168.144\n78.39.234.140\n109.72.197.1\n185.137.25.214\n2.23.168.7\n78.157.41.60\n2.23.168.96\n185.208.175.228\n81.91.145.2\n2.23.168.47\n185.255.91.60\n2.23.170.80\n2.23.168.213\n2.23.168.174\n65.109.34.234\n5.160.128.142\n23.77.7.74\n92.123.128.176\n104.109.250.232\n92.123.106.90\n92.123.102.160\n104.103.72.80\n96.16.248.159\n104.89.170.140\n184.86.103.158\n104.126.37.176\n72.246.28.215\n23.73.2.75\n184.51.133.123\n88.221.168.204\n88.221.169.205\n96.16.122.137\n104.103.72.50\n23.72.248.210\n80.191.243.226\n80.210.40.37\n2.16.19.136\n2.16.220.191\n2.16.220.194\n2.16.221.4\n2.16.221.37\n2.16.221.84\n2.16.221.116\n2.16.223.7\n2.188.21.240\n2.21.2.33\n2.21.2.42\n2.21.2.51\n2.21.2.80\n2.21.2.81\n2.21.2.99\n2.21.2.104\n2.21.2.105\n2.21.2.123\n2.23.41.22\n2.23.168.7\n2.23.168.47\n2.23.168.96\n2.23.168.144\n2.23.168.174\n2.23.168.213\n2.23.168.250\n2.23.168.254\n2.23.169.12\n2.23.169.42\n2.23.169.105\n2.23.169.111\n2.23.170.80\n23.34.75.229\n23.50.176.34\n23.197.216.67\n23.208.64.169\n23.208.176.67\n23.215.60.74\n23.221.29.186\n23.221.30.96\n31.214.169.244\n37.191.76.110\n37.191.95.70\n46.32.31.30\n50.7.4.107\n50.7.4.243\n50.7.4.244\n50.7.5.85\n63.141.252.203\n78.39.234.140\n78.157.41.60\n185.200.232.50\n185.208.174.167\n185.208.175.228\n185.255.91.60\n5.160.13.85\n5.160.128.142\n92.123.106.11\n92.123.106.42\n92.123.106.43\n92.123.106.90\n95.101.133.42\n104.103.65.5\n109.72.197.1\n142.54.178.211\n164.138.17.122\n172.237.127.6\n178.252.128.66\n184.26.54.19\n184.26.54.24\n184.84.221.34\n185.50.37.52\n185.88.178.196\n185.109.61.27\n185.141.106.238\n185.200.232.42\n185.200.232.43\n80.191.243.226\n80.210.40.37\n2.16.19.136\n2.16.220.191\n2.16.220.194\n2.16.221.4\n2.16.221.37\n2.16.221.84\n2.16.221.116\n2.16.223.7\n2.188.21.240\n2.21.2.33\n2.21.2.42\n2.21.2.51\n2.21.2.80\n2.21.2.81\n2.21.2.99\n2.21.2.104\n2.21.2.105\n2.21.2.123\n2.23.41.22\n2.23.168.7\n2.23.168.47\n2.23.168.96\n2.23.168.144\n2.23.168.174\n2.23.168.213\n2.23.168.250\n2.23.168.254\n2.23.169.12\n2.23.169.42\n2.23.169.105\n2.23.169.111\n2.23.170.80\n23.34.75.229\n23.50.176.34\n23.197.216.67\n23.208.64.169\n23.208.176.67\n23.215.60.74\n23.221.29.186\n23.221.30.96\n31.214.169.244\n37.191.76.110\n37.191.95.70\n46.32.31.30\n50.7.4.107\n50.7.4.243\n50.7.4.244\n50.7.5.85\n63.141.252.203\n78.39.234.140\n78.157.41.60\n92.123.106.11\n92.123.106.42\n92.123.106.43\n92.123.106.90\n95.101.133.42\n104.103.65.5\n109.72.197.1\n142.54.178.211\n164.138.17.122\n172.237.127.6\n178.252.128.66\n184.26.54.19\n184.26.54.24\n184.84.221.34\n185.50.37.52\n185.88.178.196\n185.109.61.27\n185.141.106.238\n185.200.232.42\n185.200.232.43\n185.200.232.50\n185.208.174.167\n185.208.175.228\n185.255.91.60\n5.160.13.85\n5.160.128.142\n2.16.1.152\n81.91.145.2\n5.160.13.85\n2.23.168.254\n2.21.2.120\n2.23.169.111\n104.103.65.5\n185.137.25.214\n2.16.19.136\n♦️ دانلود\n 🤩دور زدن نت ملی \n@proxy_kafee",
-      "views": "6.9K",
+      "views": "10.2K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -60,7 +96,7 @@
       "id": 50743,
       "time": "2026-12-28T19:10:28+00:00",
       "text": "🔴 خط فقر در تهران به 90 میلیون تومان در ماه رسید.\n\n\n🔥 پروکسی 🔥 پروکسی 🔥\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "8.37K",
+      "views": "11K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -69,7 +105,7 @@
       "id": 50742,
       "time": "2026-12-28T19:02:13+00:00",
       "text": "دیگ من زحمتمو کشیدم پس نامردی نکنید ری اکشن فراموش نکنید ☺️🙏 آخر شب اوپن بروزرسانی میکنم",
-      "views": "8.35K",
+      "views": "10.6K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -78,7 +114,7 @@
       "id": 50732,
       "time": "2026-12-28T19:00:13+00:00",
       "text": "دانلود برنامه از گوگل پلی\nدانلود اپلیکیشن wg\n\n(آموزش گذاشتن فایل در برنامه) اول ذخیره کنید بعد داخل برنامه اجرا کنید\n\nاگر وصل نشد رو اینجا کلیک کنید \n\n\n@proxy_kafee\n\n#وایگراد",
-      "views": "8.33K",
+      "views": "10.7K",
       "reactions": [],
       "images": [],
       "videos": []
