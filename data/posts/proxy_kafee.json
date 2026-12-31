@@ -1,12 +1,12 @@
 {
   "channel": "proxy_kafee",
-  "last_update": "2026-12-30 22:35:18",
+  "last_update": "2026-12-31 03:16:14",
   "posts": [
     {
       "id": 50845,
       "time": "2026-12-30T20:18:42+00:00",
       "text": "vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?alpn=h2&encryption=none&fp=firefox&host=ch3.skskks.top&mode=auto&path=%2Fxh&security=tls&sni=ch3.skskks.top&type=xhttp#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%201\nvless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443?encryption=none&fp=&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&security=reality&sid=81628ceb&sni=ch3.skskks.top&type=grpc#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%202\nvless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.96.109:7890?encryption=none&flow=xtls-rprx-vision&fp=&pbk=jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM&security=reality&sid=8c01e365&sni=autha.com&type=tcp#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%203\nvless://711c018e-2692-4aa8-93f3-544d83fcd16c@jdwacdi.cvewfjg.shop:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs&security=reality&sid=7a76f3c4b9dd&sni=www.cloudflare.com&type=tcp#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%204\nvless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?encryption=none&flow=xtls-rprx-vision&fp=&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sni=fuck.rkn&type=tcp#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%205\ntrojan://0c075281-23c1-4e73-b52f-86e6991a537c@159.69.245.32:443?host=gp3ws.wqky.2ap.ks.10081.cc.cd&path=%2Fpg%2Fli8571-f86256e9bb5299f2&sni=gp3ws.wqky.2ap.ks.10081.cc.cd&type=ws#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%206\nvless://f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb@2.28.55.241:443?encryption=none&host=bvymczyhm7.ts.edui.bbroot.com&path=%2Fpg%2Fli8571-f86256e9bb5299f2&security=tls&sni=bvymczyhm7.ts.edui.bbroot.com&type=ws#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%207\nvless://ee76f6a6-6d4f-4373-b1eb-46b6a68f4ed7@94.130.148.115:1102?encryption=none&fp=&mode=packet-up&path=%2F&pbk=r753xovnUQvFw0toamiB3UsmgR33o8SXswOK_HrKrmU&security=reality&sid=886cff912766c2d1&sni=www.aparat.com&type=xhttp#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%208\nvless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&host=ch2.skskks.top&mode=auto&path=%2Fxh&security=tls&sni=ch2.skskks.top&type=xhttp#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%209\nvless://f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb@193.42.60.24:443?encryption=none&host=nui9ccp0x9.ts.10083.cc.cd&path=%2Fpg%2Fli8571-f86256e9bb5299f2&security=tls&sni=nui9ccp0x9.ts.10083.cc.cd&type=ws#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2010\nvmess://eyJhZGQiOiIzMS41Ni4xMDIuMTUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoiQHByb3h5X2thZmVlINis2KfZiNuM2K8g2LTYp9mHIPCfkZEg8J+HqfCfh6ogMTEiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=\nvmess://eyJhZGQiOiIxODUuMjIyLjIwMy42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IkBwcm94eV9rYWZlZSDYrNin2YjbjNivINi02KfZhyDwn5GRIPCfh7Xwn4e5IDEyIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9\n\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
-      "views": "3.55K",
+      "views": "4.65K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -15,7 +15,7 @@
       "id": 50844,
       "time": "2026-12-30T18:24:55+00:00",
       "text": "پسورد تمام فایل اوپن آیدی چنل 👇👇تمام اپراتورها متصل ری اکشن فراموش نکنید \n\n@proxy_kafee",
-      "views": "6.85K",
+      "views": "7.73K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -24,7 +24,7 @@
       "id": 50843,
       "time": "2026-12-30T18:24:13+00:00",
       "text": "",
-      "views": "6.88K",
+      "views": "7.76K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -33,7 +33,7 @@
       "id": 50833,
       "time": "2026-12-30T18:24:13+00:00",
       "text": "#openvpn\n#کانفیگ #config\n#فیلترشکن\nکانفیگ open vpn 😈\n\nدانلود فایل برنامه open vpn\n\nدانلود برای آیفون \n\nحتما آپدیت کنید از گوگل پلی ❤️‍🔥\n\nخطا retry داد ۴ الی ۵ بزنید روی retry وصل میشه 🌹l",
-      "views": "6.83K",
+      "views": "7.7K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -42,7 +42,7 @@
       "id": 50832,
       "time": "2026-12-30T18:09:45+00:00",
       "text": "🛑🛑بنیامین نتانیاهو ، در کنست: طرح حمله به ایران که چند هفته پیش از انتخابات با همکاری آمریکا آماده شد، همچون شمشیری تیز آماده است. هدف باید سرنگونی رژیم ایران باشد. ما به‌عنوان اپوزیسیون در تمامی جبهه‌ها با دولت مقابله خواهیم کرد، اما در صورت اجرای این عملیات، تمام‌قد از آن حمایت خواهیم کرد.\n\n🔥 پروکسی 🔥 پروکسی 🔥\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "7.09K",
+      "views": "7.74K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -51,7 +51,7 @@
       "id": 50831,
       "time": "2026-12-30T18:06:15+00:00",
       "text": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@93.177.115.61:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%208\ntrojan://0c075281-23c1-4e73-b52f-86e6991a537c@171.22.114.64:8443?host=k5acb.jtpy.bwj.8g.edush.ccwu.cc&path=%2Fpg%2Fli8571-f86256e9bb5299f2&sni=k5acb.jtpy.bwj.8g.edush.ccwu.cc&type=ws#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%209\nvless://f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb@72.60.35.189:8443?encryption=none&host=7ab5k7jgo1.ts.edui.bbroot.com&path=%2Fpg%2Fli8571-f86256e9bb5299f2&security=tls&sni=7ab5k7jgo1.ts.edui.bbroot.com&type=ws#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2010\nvless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?encryption=none&fp=firefox&host=ch2.skskks.top&mode=auto&path=%2Fxh&security=tls&sni=ch2.skskks.top&type=xhttp#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2011\nvless://f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb@5.45.111.195:443?encryption=none&host=p9cw2r4uvu.ts.xiu001.cc.cd&path=%2Fpg%2Fli8571-f86256e9bb5299f2&security=tls&sni=p9cw2r4uvu.ts.xiu001.cc.cd&type=ws#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2012\ntrojan://0c075281-23c1-4e73-b52f-86e6991a537c@178.105.105.182:8443?host=k5acb.jtpy.bwj.8g.edush.ccwu.cc&path=%2Fpg%2Fli8571-f86256e9bb5299f2&sni=k5acb.jtpy.bwj.8g.edush.ccwu.cc&type=ws#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2013\nvless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?encryption=none&fp=&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&security=reality&sid=8a0cce76&sni=it.nvidia.com&type=grpc#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2014\nvless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@84.75.165.25:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2015\n\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
-      "views": "7.24K",
+      "views": "7.87K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -60,7 +60,7 @@
       "id": 50828,
       "time": "2026-12-30T17:53:24+00:00",
       "text": "vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.89.179:7382?security=reality&encryption=none&pbk=jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=nonhr.info&sid=8c01e365#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%201\ntrojan://0c075281-23c1-4e73-b52f-86e6991a537c@171.22.114.64:8443?path=%2Fpg%2Fli8571-f86256e9bb5299f2&security=tls&insecure=0&host=k5acb.jtpy.bwj.8g.edush.ccwu.cc&type=ws&allowInsecure=0&sni=k5acb.jtpy.bwj.8g.edush.ccwu.cc#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%202\ntrojan://0c075281-23c1-4e73-b52f-86e6991a537c@178.105.105.182:8443?path=%2Fpg%2Fli8571-f86256e9bb5299f2&security=tls&insecure=0&host=k5acb.jtpy.bwj.8g.edush.ccwu.cc&type=ws&allowInsecure=0&sni=k5acb.jtpy.bwj.8g.edush.ccwu.cc#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%203\nss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%204\nvless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@142.202.48.79:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%205\nvless://0139a115-6885-4a78-85f4-cca41306b416@31.56.214.236:443?security=reality&encryption=none&pbk=TDYUzMjtAUkbHkTYQr2hBZ9CBrf2hRhRmkC1mDNlWQg&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=de.autoparts244.net&sid=e6ca1c6d68a99ce6#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%206\nvless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.114.120.97:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%201\nvless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.89.179:7382?encryption=none&flow=xtls-rprx-vision&fp=&pbk=jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM&security=reality&sid=8c01e365&sni=nonhr.info&type=tcp#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%202\nvless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@202.50.253.133:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%203\nvless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?encryption=none&fp=&mode=auto&path=%2F_next%2Fstatic%2Fchunks%2Ffca6e13b84a56e74-47a74c7d.js%2F%3FTelegram%D0%B2%D2%96%E2%80%9DV2ray_confiig%D0%B2%D2%96%E2%80%9DV2ray_confiig%D0%B2%D2%96%E2%80%9DV2ray_confiig%D0%B2%D2%96%E2%80%9DV2ray_confiig&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&security=reality&sid=fced7dc1d1f38b1e&sni=www.samsung.com&type=xhttp#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%204\nvless://f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb@5.135.141.200:8443?encryption=none&host=uj3hiu7b6t.ts.xiu002.cc.cd&path=%2Fpg%2Fli8571-f86256e9bb5299f2&security=tls&sni=uj3hiu7b6t.ts.xiu002.cc.cd&type=ws#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%205\nvless://29f178f7-f96f-46ba-8fc0-bbcd690ba788@82.118.16.189:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4&security=reality&sid=1e9a49dd374c1191&sni=www.cloudflare.com&type=tcp#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%206\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
-      "views": "8.04K",
+      "views": "8.61K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -69,7 +69,7 @@
       "id": 50827,
       "time": "2026-12-30T15:13:29+00:00",
       "text": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.223:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%201\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%202\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.184:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%203\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.157:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%204\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%205\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.202:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%206\nss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ@82.38.31.46:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%207\nss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.214:8080#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%208\nvmess://eyJhZGQiOiIyMDIuNTAuMjUzLjc4IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IkBwcm94eV9rYWZlZSDYrNin2YjbjNivINi02KfZhyDwn5GRIDkiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=\nss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@154.47.19.45:19999#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2010\nss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-ch8009.shopingggg.ir:19999#%40proxy_kafee%20%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%20%D8%B4%D8%A7%D9%87%20%F0%9F%91%91%2011\n#ویتوری #v2box \nری اکشن فراموش نکنید \n‌\n@proxy_kafee \n\nآموزش ساخت نپستر یاهمون nvp tunell 🔥\n\nکلاینت جدید ساخت بکس شیر خورشید",
-      "views": "9.67K",
+      "views": "10.1K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -78,7 +78,7 @@
       "id": 50826,
       "time": "2026-12-30T15:00:20+00:00",
       "text": "کانفیگ sing box جدید \n📱دانلود برنامه sing box\n\nلینک گیت هاب \nروش پینگ گرفتن از سرورها\n\n@singbox1\n\n#singbox\n\nهمه اپراتورها",
-      "views": "9.13K",
+      "views": "9.51K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -87,7 +87,7 @@
       "id": 50825,
       "time": "2026-12-30T14:18:25+00:00",
       "text": "⚠️🛑 از شنبه اینترنت ۴۰ درصد گرون میشه!\n\nتعرفه‌های اینترنت همراه، ADSL، فیبر نوری و تلفن ثابت از روز شنبه با افزایش ۴۰ درصدی محاسبه میشن.\n\n🔥 پروکسی 🔥 پروکسی 🔥 پروکسی 🔥\n\n\n#✍ joker new\n𓆩 🟩🟩⬜️☀️🦁⬜️🟥🟥 𓆪\n𓅛 ━━ پروکسی کافه━━ 𓅛",
-      "views": "9.8K",
+      "views": "10.1K",
       "reactions": [],
       "images": [],
       "videos": []
@@ -96,7 +96,7 @@
       "id": 50815,
       "time": "2026-12-30T14:07:55+00:00",
       "text": "#openvpn\n#کانفیگ #config\n#فیلترشکن\nکانفیگ open vpn 😈\n\nدانلود فایل برنامه open vpn\n\nدانلود برای آیفون \n\nحتما آپدیت کنید از گوگل پلی ❤️‍🔥\n\nخطا retry داد ۴ الی ۵ بزنید روی retry وصل میشه 🌹l",
-      "views": "9.77K",
+      "views": "10.1K",
       "reactions": [],
       "images": [],
       "videos": []
